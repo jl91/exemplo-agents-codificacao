@@ -20,7 +20,7 @@ export abstract class BaseModel implements BaseEntity {
     this.id = props.id;
     this.createdAt = props.createdAt;
     this.updatedAt = props.updatedAt;
-    Object.freeze(this);
+    // NÃO chamar Object.freeze aqui - classes filhas precisam adicionar propriedades
   }
 
   /**

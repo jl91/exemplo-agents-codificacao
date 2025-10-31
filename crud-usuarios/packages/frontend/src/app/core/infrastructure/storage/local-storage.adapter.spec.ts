@@ -18,7 +18,10 @@ describe('LocalStorageAdapter', () => {
 
     // Mock do localStorage
     const mockLocalStorage = {
-      getItem: (key: string): string | null => store[key] || null,
+      getItem: (key: string): string | null => {
+        // Retornar undefined se não existir, caso contrário retornar o valor (mesmo que seja string vazia)
+        return key in store ? store[key] : null;
+      },
       setItem: (key: string, value: string): void => {
         store[key] = value;
       },

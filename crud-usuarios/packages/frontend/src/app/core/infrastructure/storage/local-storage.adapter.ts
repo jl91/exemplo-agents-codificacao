@@ -11,9 +11,15 @@ import { StoragePort } from '../../application/ports/storage.port';
 export class LocalStorageAdapter implements StoragePort {
   get<T>(key: string): T | null {
     const item = localStorage.getItem(key);
-    if (!item) {
+    // Verificar apenas null, não string vazia
+    if (item === null) {
       return null;
     }
+    // Se item === '', retornar como string vazia
+    if (item === '') {
+      return item as T;
+    }
+    // Tentar parsear JSON
     try {
       return JSON.parse(item) as T;
     } catch {

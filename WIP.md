@@ -667,29 +667,31 @@ Criar suite de testes de integração inicial.
 
 ## 👀 REVIEW
 
-### [TASK-0002] Configurar projeto Angular 20+ - CORREÇÕES APLICADAS ✓
+### [TASK-0002] Configurar projeto Angular 20+ - ⚠️ REPROVADO NO REVIEW #2
 **Prioridade:** CRÍTICA
 **Estimativa:** 3h
-**Tempo Real:** 45min (implementação) + 3h (correções)
+**Tempo Real:** 45min (implementação) + 3h (correções R1) + pendente (correções R2)
 **Responsável:** @agente-coder
 **Iniciada em:** 2024-10-31 01:00
 **Primeira tentativa:** 2024-10-31 01:45
 **Review #1:** 2024-10-31 01:50 - REPROVADO (88%)
-**Correções aplicadas:** 2024-10-31 03:30
-**Aguardando Review #2**
+**Correções R1 aplicadas:** 2024-10-31 03:30
+**Review #2:** 2024-10-31 03:45 - REPROVADO (68%)
+**Aguardando Correções R2**
 
-**Status:** ✅ CORREÇÕES CONCLUÍDAS - Aguardando novo review
+**Status:** ❌ REPROVADO - Cobertura OK mas 36.3% testes falhando
 
-**Correções Aplicadas:**
-1. ✅ Cobertura aumentada para 96.7% (era 85%, necessário 90%)
-2. ✅ Criados 5 arquivos de testes para camada core:
-   - core/domain/models/base.model.spec.ts (27 testes)
-   - core/domain/errors/index.spec.ts (38 testes)
-   - core/application/services/base.service.spec.ts (20 testes)
-   - core/infrastructure/http/http.adapter.spec.ts (18 testes)
-   - core/infrastructure/storage/local-storage.adapter.spec.ts (28 testes)
-3. ✅ Configurado jest.config.ts para excluir rotas da cobertura
-4. ✅ Removido arquivo nx-welcome.ts não utilizado
+**Review #2 - Problemas Identificados:**
+1. ❌ 49 de 135 testes falhando (36.3%)
+2. ❌ Object.freeze em classes base quebra herança (DomainError, BaseModel)
+3. ❌ ValidationError e NotFoundError não conseguem definir this.name após super()
+4. ⚠️ LocalStorageAdapter trata string vazia como null
+
+**Pontos Positivos Review #2:**
+1. ✅ Cobertura 96.7% (meta 90% atingida!)
+2. ✅ TypeScript strict mantido (zero any)
+3. ✅ 86 testes passando (componentes, adapters, services)
+4. ✅ Arquitetura hexagonal testada
 
 **Descrição:**
 Criar aplicação Angular 20+ com configurações standalone e Angular Material Design.
