@@ -13,10 +13,20 @@ export class DomainError extends Error {
 }
 
 export class ValidationError extends DomainError {
-  constructor(message: string, public readonly field?: string) {
+  readonly field?: string;
+  
+  constructor(message: string, field?: string) {
     super(message);
     this.name = 'ValidationError';
-    Object.freeze(this);
+    
+    Object.defineProperty(this, 'field', {
+      value: field,
+      writable: false,
+      enumerable: true,
+      configurable: false
+    });
+    
+    // Não chamar Object.freeze novamente pois super() já faz isso
   }
 }
 

@@ -3,6 +3,11 @@ export default {
   preset: '../../jest.preset.js',
   setupFilesAfterEnv: ['<rootDir>/src/test-setup.ts'],
   coverageDirectory: '../../coverage/packages/frontend',
+  coveragePathIgnorePatterns: [
+    '/node_modules/',
+    '\\.routes\\.ts$',
+    'nx-welcome\\.ts$'
+  ],
   transform: {
     '^.+\\.(ts|mjs|js|html)$': [
       'jest-preset-angular',
