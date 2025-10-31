@@ -1,0 +1,1 @@
+Leia o arquivo AGENTS.md

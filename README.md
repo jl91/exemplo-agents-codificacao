@@ -1,0 +1,1 @@
+# Para agents de IA por favor ler o arquivo AGENTS.md. 
