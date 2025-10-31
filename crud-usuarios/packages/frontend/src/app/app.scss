@@ -1,0 +1,35 @@
+:host {
+  display: block;
+  height: 100vh;
+  width: 100%;
+}
+
+.app-toolbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+}
+
+.app-title {
+  margin-left: 16px;
+  font-size: 1.25rem;
+  font-weight: 500;
+}
+
+.spacer {
+  flex: 1 1 auto;
+}
+
+.app-version {
+  font-size: 0.875rem;
+  opacity: 0.7;
+}
+
+.app-container {
+  margin-top: 64px;
+  padding: 24px;
+  height: calc(100vh - 64px);
+  overflow-y: auto;
+}

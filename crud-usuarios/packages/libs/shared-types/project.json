@@ -1,0 +1,26 @@
+{
+  "name": "shared-types",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "packages/libs/shared-types/src",
+  "projectType": "library",
+  "tags": ["scope:shared", "type:lib"],
+  "targets": {
+    "build": {
+      "executor": "@nx/js:tsc",
+      "outputs": ["{options.outputPath}"],
+      "options": {
+        "outputPath": "dist/packages/libs/shared-types",
+        "main": "packages/libs/shared-types/src/index.ts",
+        "tsConfig": "packages/libs/shared-types/tsconfig.lib.json",
+        "assets": ["packages/libs/shared-types/*.md"]
+      }
+    },
+    "test": {
+      "executor": "@nx/jest:jest",
+      "outputs": ["{workspaceRoot}/coverage/{projectRoot}"],
+      "options": {
+        "jestConfig": "packages/libs/shared-types/jest.config.ts"
+      }
+    }
+  }
+}

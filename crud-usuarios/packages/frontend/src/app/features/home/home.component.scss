@@ -1,0 +1,32 @@
+.home-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 32px 16px;
+  min-height: calc(100vh - 128px);
+}
+
+.welcome-card {
+  max-width: 800px;
+  width: 100%;
+
+  h1 {
+    font-size: 2rem;
+    font-weight: 500;
+    color: #3f51b5;
+    margin: 0;
+  }
+
+  ul {
+    padding-left: 24px;
+    line-height: 1.8;
+
+    li {
+      margin-bottom: 8px;
+    }
+  }
+}
+
+mat-card-actions {
+  padding: 16px;
+}

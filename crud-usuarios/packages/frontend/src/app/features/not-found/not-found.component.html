@@ -1,0 +1,20 @@
+<div class="not-found-container">
+  <mat-card class="not-found-card">
+    <mat-card-content>
+      <div class="error-content">
+        <mat-icon class="error-icon">error_outline</mat-icon>
+        <h1 class="error-code">{{ code }}</h1>
+        <h2 class="error-title">{{ title }}</h2>
+        <p class="error-description">
+          A página que você está procurando não existe ou foi movida.
+        </p>
+      </div>
+    </mat-card-content>
+    <mat-card-actions>
+      <button mat-raised-button color="primary" [routerLink]="['/']">
+        <mat-icon>home</mat-icon>
+        Voltar para Home
+      </button>
+    </mat-card-actions>
+  </mat-card>
+</div>

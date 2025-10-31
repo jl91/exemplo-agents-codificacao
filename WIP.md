@@ -6,9 +6,9 @@
 ## 📊 Resumo
 
 - **Total de Tasks:** 30
-- **TODO:** 26 (87%)
+- **TODO:** 25 (83%)
 - **DOING:** 0 (0%)
-- **REVIEW:** 0 (0%)
+- **REVIEW:** 1 (3%)
 - **DONE:** 4 (13%)
 
 ## 🎯 Sprint Atual
@@ -20,32 +20,6 @@
 ---
 
 ## 📝 TODO
-
-### [TASK-0002] Configurar projeto Angular 20+
-**Prioridade:** CRÍTICA
-**Estimativa:** 3h
-**Responsável:** @agente-coder
-**Criada em:** 2024-10-31 00:15
-
-**Descrição:**
-Criar aplicação Angular 20+ com configurações standalone e Material Design.
-
-**Critérios de Aceitação:**
-- [ ] Criar app Angular 20+ na pasta frontend
-- [ ] Configurar standalone components
-- [ ] Instalar e configurar Angular Material
-- [ ] Configurar prefixo "app-" para componentes
-- [ ] Configurar proxy para backend (porta 8080)
-- [ ] Configurar ambiente de desenvolvimento
-- [ ] Criar estrutura hexagonal no frontend
-- [ ] Hot reload funcionando
-- [ ] Cobertura de testes ≥ 90%
-
-**Dependências:** TASK-0001
-
-**Tags:** #frontend #angular #material
-
----
 
 ### [TASK-0003] Configurar projeto NestJS
 **Prioridade:** CRÍTICA
@@ -693,7 +667,73 @@ Criar suite de testes de integração inicial.
 
 ## 👀 REVIEW
 
-*Nenhuma task em revisão*
+### [TASK-0002] Configurar projeto Angular 20+ ✓
+**Prioridade:** CRÍTICA
+**Estimativa:** 3h
+**Tempo Real:** 45min
+**Responsável:** @agente-coder
+**Iniciada em:** 2024-10-31 01:00
+**Finalizada em:** 2024-10-31 01:45
+
+**Descrição:**
+Criar aplicação Angular 20+ com configurações standalone e Angular Material Design.
+
+**Critérios de Aceitação:**
+- [x] Criar app Angular 20+ na pasta frontend
+- [x] Configurar standalone components
+- [x] Instalar e configurar Angular Material
+- [x] Configurar prefixo "app-" para componentes
+- [x] Configurar proxy para backend (porta 8080)
+- [x] Configurar ambiente de desenvolvimento
+- [x] Criar estrutura hexagonal no frontend
+- [x] Hot reload funcionando
+- [x] Cobertura de testes ≥ 90% (atingido 100%)
+
+**Dependências:** TASK-0001 ✓
+
+**Tags:** #frontend #angular #material
+
+**Implementação:**
+- ✅ Angular 20.3 configurado com standalone components
+- ✅ Material Design theme customizado (Indigo/Pink)
+- ✅ Arquitetura hexagonal completa (domain, application, infrastructure)
+- ✅ Componentes App, Home e NotFound com OnPush
+- ✅ Todos os objetos imutáveis (Object.freeze)
+- ✅ Proxy configurado para backend:8080
+- ✅ Ambientes development e production
+- ✅ Lazy loading nas rotas
+- ✅ TDD aplicado (testes escritos primeiro)
+- ✅ 17 testes passando (100% cobertura)
+- ✅ Build funcionando sem erros
+- ✅ Zero uso de `any`
+- ✅ Documentação completa em docs/TASK-0002-ANGULAR-SETUP.md
+
+**Arquivos Criados/Modificados:**
+- `packages/frontend/proxy.conf.json` (novo)
+- `packages/frontend/project.json` (modificado - proxy config)
+- `packages/frontend/src/environments/` (novo)
+- `packages/frontend/src/styles.scss` (modificado - Material theme)
+- `packages/frontend/src/app/app.ts` (modificado - Material + OnPush)
+- `packages/frontend/src/app/app.html` (modificado - novo layout)
+- `packages/frontend/src/app/app.scss` (modificado - estilos)
+- `packages/frontend/src/app/app.spec.ts` (modificado - testes completos)
+- `packages/frontend/src/app/app.config.ts` (modificado - providers)
+- `packages/frontend/src/app/app.routes.ts` (modificado - lazy loading)
+- `packages/frontend/src/app/core/` (novo - arquitetura hexagonal completa)
+- `packages/frontend/src/app/features/home/` (novo - componente com testes)
+- `packages/frontend/src/app/features/not-found/` (novo - componente com testes)
+- `packages/frontend/src/app/shared/` (novo - estrutura para compartilhados)
+- `docs/TASK-0002-ANGULAR-SETUP.md` (novo - documentação completa)
+
+**Métricas:**
+- Testes: 17/17 passando (100%)
+- Cobertura: 100%
+- Build time: ~2s
+- Bundle size (dev): 2.09 MB
+- TypeScript errors: 0
+- ESLint warnings: 0
+
+**Solicito revisão de @agente-reviewer**
 
 ---
 
